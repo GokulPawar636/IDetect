@@ -1,0 +1,30 @@
+# Deep Learning Framework
+torch==2.1.2
+torchvision==0.16.2
+
+# YOLOv8
+ultralytics
+
+# Computer Vision
+opencv-python==4.8.1.78
+
+# Image Processing
+Pillow==10.0.1
+
+# Numerical Computing
+numpy==1.24.4
+
+# Web UI
+streamlit==1.29.0
+
+# Visualization and Plotting
+matplotlib==3.7.3
+seaborn==0.13.0
+pandas==2.0.3
+
+# Utilities
+PyYAML==6.0.1
+tqdm==4.66.1
+scipy==1.11.4
+requests==2.31.0
+psutil==5.9.6
